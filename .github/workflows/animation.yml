@@ -1,0 +1,131 @@
+name: Profile Animations
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/animation.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-animations
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: codename-harsh
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=#0D9488&color_dots=#EBEDF0,#99F6E4,#5EEAD4,#14B8A6,#115E59
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#38BDF8&color_dots=#161B22,#134E4A,#0F766E,#14B8A6,#5EEAD4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate animated terminal
+        run: |
+          mkdir -p dist
+
+          cat > dist/terminal.svg <<'EOF'
+          <svg xmlns="http://www.w3.org/2000/svg"
+               width="850" height="195"
+               viewBox="0 0 850 195">
+
+            <defs>
+              <linearGradient id="gradient">
+                <stop offset="0%" stop-color="#0D1117"/>
+                <stop offset="100%" stop-color="#132733"/>
+              </linearGradient>
+
+              <linearGradient id="accent">
+                <stop offset="0%" stop-color="#0D1117"/>
+                <stop offset="50%" stop-color="#2DD4BF"/>
+                <stop offset="100%" stop-color="#0D1117"/>
+              </linearGradient>
+
+              <clipPath id="frame">
+                <rect width="848" height="193" x="1" y="1" rx="12"/>
+              </clipPath>
+            </defs>
+
+            <rect x="1" y="1" width="848" height="193"
+                  rx="12" fill="url(#gradient)"
+                  stroke="#263747"/>
+
+            <circle cx="23" cy="22" r="4" fill="#F87171"/>
+            <circle cx="38" cy="22" r="4" fill="#FBBF24"/>
+            <circle cx="53" cy="22" r="4" fill="#34D399"/>
+
+            <text x="425" y="26" text-anchor="middle"
+                  font-family="monospace" font-size="11"
+                  fill="#94A3B8">codename-harsh — terminal</text>
+
+            <path d="M1 42 H849" stroke="#263747"/>
+
+            <g font-family="monospace" font-size="14">
+
+              <text x="25" y="72" fill="#2DD4BF">harsh@github:~$</text>
+              <text x="165" y="72" fill="#E2E8F0">whoami</text>
+
+              <text x="25" y="96" fill="#94A3B8">Computer Science Student / Developer</text>
+
+              <text x="25" y="125" fill="#2DD4BF">harsh@github:~$</text>
+              <text x="165" y="125" fill="#E2E8F0">./build_future</text>
+
+              <text x="25" y="151" fill="#94A3B8">Learning. Engineering. Creating.</text>
+
+              <rect x="292" y="139" width="8" height="15"
+                    rx="1" fill="#2DD4BF">
+                <animate attributeName="opacity"
+                         values="1;0;1"
+                         dur="1s"
+                         repeatCount="indefinite"/>
+              </rect>
+
+            </g>
+
+            <circle cx="694" cy="22" r="4" fill="#2DD4BF">
+              <animate attributeName="opacity"
+                       values="1;0.25;1"
+                       dur="2s"
+                       repeatCount="indefinite"/>
+            </circle>
+
+            <text x="707" y="26" font-size="10"
+                  font-family="monospace"
+                  fill="#2DD4BF">BUILD MODE</text>
+
+            <g clip-path="url(#frame)">
+              <rect x="-200" y="191" width="200" height="2"
+                    fill="url(#accent)">
+                <animate attributeName="x"
+                         from="-200" to="850"
+                         dur="4s"
+                         repeatCount="indefinite"/>
+              </rect>
+            </g>
+
+          </svg>
+          EOF
+
+      - name: Publish animations
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: profile-assets
+          build_dir: dist
+          keep_history: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
