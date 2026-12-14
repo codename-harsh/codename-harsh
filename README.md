@@ -59,7 +59,7 @@ philosophy: Build. Break. Learn. Repeat.
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/codename-harsh/codename-harsh/profile-assets/terminal.svg" alt="Animated developer terminal"/>
+<img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/profile-assets/terminal.svg" alt="Animated developer terminal"/>
 
 </div>
 
@@ -169,7 +169,7 @@ A privacy-focused payment experience featuring dynamic QR passes, expiration con
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=codename-harsh&bg_color=0d1117&color=94a3b8&line=2dd4bf&point=ffffff&area=true&hide_border=true&custom_title=Commit%20Activity" alt="Contribution activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=codename-harsh&bg_color=0d1117&color=94a3b8&line=2dd4bf&point=ffffff&area=true&hide_border=true&custom_title=Commit%20Activity" alt="Contribution activity graph"/>
 
 </div>
 
@@ -182,9 +182,9 @@ A privacy-focused payment experience featuring dynamic QR passes, expiration con
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codename-harsh/codename-harsh/profile-assets/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codename-harsh/codename-harsh/profile-assets/github-snake.svg"/>
-  <img width="100%" alt="Snake eating GitHub contributions" src="https://raw.githubusercontent.com/codename-harsh/codename-harsh/profile-assets/github-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githack.com/codename-harsh/codename-harsh/profile-assets/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githack.com/codename-harsh/codename-harsh/profile-assets/github-snake.svg"/>
+  <img width="100%" alt="Snake eating GitHub contributions" src="https://raw.githack.com/codename-harsh/codename-harsh/profile-assets/github-snake.svg"/>
 </picture>
 
 <sub>A little more progress, one commit at a time.</sub>
