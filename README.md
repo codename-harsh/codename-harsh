@@ -25,7 +25,7 @@ B.Tech Computer Science student at **PSIT, Kanpur**. Started programming with **
 
 <div align="center">
 
-<a href="https://github.com/codename-harsh/SHodH-Multilingual-RAG-Research-Assistant">
+<a href="https://github.com/codename-harsh/ANVYRITH">
   <img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/anvyrith-showcase.svg" alt="ANVYRITH — Beyond Documents. Into Discovery."/>
 </a>
 
@@ -37,7 +37,7 @@ B.Tech Computer Science student at **PSIT, Kanpur**. Started programming with **
 
 > **ANVYRITH** — *Beyond Documents. Into Discovery.*
 > Evolving from a multilingual RAG assistant into an evidence-first document intelligence and research workspace. **Implemented:** browser-local PDF studio (`IndexedDB`, `PDF.js`, `pdf-lib`, English/Hindi `Tesseract.js` OCR), multi-document Q&A with `[p.N]` page citations, optional `FastAPI` + `Qdrant` hybrid dense/BM25 retrieval + `Cross-Encoder` reranking (`RAGAS` evaluated), plus `Summary`, `Revision Chart`, `Mind Map`, `Flashcards`, `Quiz`, `Notes`, and `.docx`/`.pptx` export. **In progress:** accessible multi-provider free-tier model routing and hosted multi-user workspace isolation.
-> → [`codename-harsh/SHodH-Multilingual-RAG-Research-Assistant`](https://github.com/codename-harsh/SHodH-Multilingual-RAG-Research-Assistant)
+> → [`codename-harsh/ANVYRITH`](https://github.com/codename-harsh/ANVYRITH)
 
 <br/>
 
