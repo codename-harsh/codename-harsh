@@ -1,183 +1,132 @@
-<!-- PROFILE HEADER -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:080C14,50:122536,100:125E5A&text=Harshvardhan%20Singh&fontSize=44&fontColor=F1F5F9&fontAlignY=43&animation=fadeIn&desc=Computer%20Science%20%2F%20Developer%20%2F%20Builder&descSize=15&descAlignY=67" alt="Harshvardhan Singh"/>
+<!-- 1. CUSTOM ANIMATED HERO -->
+<img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/hero.svg" alt="Harshvardhan Singh — Software Engineering, Applied AI, Systems"/>
 
-<a href="https://github.com/codename-harsh">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=750&height=55&lines=Turning+ideas+into+working+systems.;Exploring+AI%2C+Security+%26+Engineering.;Solving+problems.+Building+products.;Always+a+work+in+progress." alt="Typing animation"/>
-</a>
+</div>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/codenameharsh07/">
-  <img src="https://img.shields.io/badge/LinkedIn-101820?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
-<a href="https://x.com/codenameharsh">
-  <img src="https://img.shields.io/badge/Twitter-101820?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-<a href="https://t.me/harshxx66">
-  <img src="https://img.shields.io/badge/Telegram-101820?style=for-the-badge&logo=telegram&logoColor=38BDF8"/>
-</a>
-<a href="https://github.com/codename-harsh">
-  <img src="https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=white"/>
+<!-- 2. DEVELOPER INTRODUCTION -->
+### `01` / About
+
+B.Tech Computer Science student at **PSIT, Kanpur**. Started programming with **C**, moved into **C++ & Data Structures and Algorithms**, and now pair regular problem-solving with building practical software across backend systems, applied AI, and web security.
+
+<div align="center">
+
+<img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/terminal.svg" alt="Developer introduction terminal"/>
+
+</div>
+
+<br/>
+
+<!-- 3. SELECTED PROJECTS (ANVYRITH FLAGSHIP) -->
+### `02` / Selected Projects
+
+<div align="center">
+
+<a href="https://github.com/codename-harsh/SHodH-Multilingual-RAG-Research-Assistant">
+  <img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/anvyrith-showcase.svg" alt="ANVYRITH — Beyond Documents. Into Discovery."/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=codename-harsh&label=PROFILE+VIEWS&color=0f766e&style=flat-square"/>
+<img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/anvyrith-pipeline.svg" alt="ANVYRITH Hybrid RAG and Study Workspace Architecture"/>
 
 </div>
 
+> **ANVYRITH** — *Beyond Documents. Into Discovery.*
+> Evolving from a multilingual RAG assistant into an evidence-first document intelligence and research workspace. **Implemented:** browser-local PDF studio (`IndexedDB`, `PDF.js`, `pdf-lib`, English/Hindi `Tesseract.js` OCR), multi-document Q&A with `[p.N]` page citations, optional `FastAPI` + `Qdrant` hybrid dense/BM25 retrieval + `Cross-Encoder` reranking (`RAGAS` evaluated), plus `Summary`, `Revision Chart`, `Mind Map`, `Flashcards`, `Quiz`, `Notes`, and `.docx`/`.pptx` export. **In progress:** accessible multi-provider free-tier model routing and hosted multi-user workspace isolation.
+> → [`codename-harsh/SHodH-Multilingual-RAG-Research-Assistant`](https://github.com/codename-harsh/SHodH-Multilingual-RAG-Research-Assistant)
+
 <br/>
-
-<!-- ABOUT -->
-
-## `01` / About me
-
-I'm **Harshvardhan Singh**, a Computer Science undergraduate at **PSIT, Kanpur**.
-
-I enjoy understanding how software works beneath the surface and building products that solve meaningful problems.
-
-My interests lie at the intersection of software engineering, artificial intelligence, privacy and cybersecurity.
-
-```yaml
-name: Harshvardhan Singh
-alias: codename-harsh
-location: India
-education: B.Tech - Computer Science
-
-currently_exploring:
-  - Data Structures & Algorithms
-  - Backend Engineering
-  - AI & RAG Systems
-  - Cybersecurity
-  - System Design
-
-philosophy: Build. Break. Learn. Repeat.
-```
 
 <div align="center">
 
-<img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/profile-assets/terminal.svg" alt="Animated developer terminal"/>
+<a href="https://github.com/codename-harsh/TraceGuard">
+  <img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/traceguard.svg" alt="TraceGuard — Web Privacy and Security Intelligence"/>
+</a>
 
 </div>
 
+> **TraceGuard** — Inspects trackers, cookies, storage, and network requests via a Chromium MV3 extension, deterministic scoring engine, `FastAPI` backend, and `Next.js` dashboard.
+> → [`Repository`](https://github.com/codename-harsh/TraceGuard) · [`Live Demo`](https://tracegu4rd.vercel.app)
+
 <br/>
 
-<!-- PROJECTS -->
+<div align="center">
 
-## `02` / Selected projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### SHodH
-
-**Multilingual RAG Research Assistant**
-
-An AI-powered document research system that delivers grounded answers with page-level citations using hybrid retrieval and reranking.
-
-`Python` `FastAPI` `Next.js` `Qdrant` `Redis`
-
-<a href="https://github.com/codename-harsh/SHodH-Multilingual-RAG-Research-Assistant">
-<img src="https://img.shields.io/badge/Explore_Project-0D1117?style=flat-square&logo=github&logoColor=2DD4BF"/>
+<a href="https://github.com/codename-harsh/maskpay">
+  <img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/maskpay.svg" alt="MaskPay — Dynamic UPI Privacy Studio"/>
 </a>
 
-</td>
+</div>
 
-<td width="50%" valign="top">
-
-### TraceGuard
-
-**Web Privacy & Security Intelligence**
-
-A privacy auditing platform designed to inspect trackers, cookies, network activity and browser privacy signals.
-
-`TypeScript` `Next.js` `Python` `FastAPI`
-
-<img src="https://img.shields.io/badge/Domain-Cybersecurity-0D1117?style=flat-square&logoColor=2DD4BF"/>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-### MaskPay
-
-**Dynamic UPI Privacy Studio**
-
-A privacy-focused payment experience featuring dynamic QR passes, expiration controls, amount locks and payment personas.
-
-`Next.js` `TypeScript` `Tailwind CSS` `Canvas API`
-
-<img src="https://img.shields.io/badge/Domain-FinTech_&_Privacy-0D1117?style=flat-square"/>
-
-</td>
-</tr>
-</table>
+> **MaskPay** — Dynamic UPI privacy studio for minting time-limited, amount-locked QR passes with instant revocation, group bill-splitting, and client-side payment personas.
+> → [`Repository`](https://github.com/codename-harsh/maskpay) · [`Live Studio`](https://maskpay-umber.vercel.app/dashboard)
 
 <div align="right">
 
-[Explore all repositories →](https://github.com/codename-harsh?tab=repositories)
+[All repositories →](https://github.com/codename-harsh?tab=repositories)
 
 </div>
 
 <br/>
 
-<!-- TECH STACK -->
-
-## `03` / Technical arsenal
+<!-- 4. ALGORITHM VISUALIZER -->
+### `03` / Algorithms & Problem Solving
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts&theme=dark"/>
-
-<br/><br/>
-
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,fastapi&theme=dark"/>
-
-<br/><br/>
-
-**Databases & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,github,linux,vscode&theme=dark"/>
+<a href="https://github.com/codename-harsh/DSA-LeetCode">
+  <img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/algorithm-visualizer.svg" alt="Algorithm Visualizer — BST In-Order Traversal, Merge Sort, Dijkstra Shortest Path"/>
+</a>
 
 </div>
 
 <br/>
 
-<!-- GITHUB STATISTICS -->
+<!-- 5. TECHNOLOGY STACK -->
+### `04` / Technical Stack
 
-## `04` / GitHub analytics
+<table>
+  <tr>
+    <td width="190"><strong>Languages</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp,python,ts,js&theme=dark" alt="C, C++, Python, TypeScript, JavaScript"/></td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" alt="React, Next.js, Tailwind CSS, HTML, CSS"/></td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark" alt="FastAPI, Node.js"/> &nbsp;<code>Celery</code> · <code>PyMuPDF</code> · <code>Cohere</code> · <code>Gemini</code></td>
+  </tr>
+  <tr>
+    <td><strong>Databases</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,redis,prisma&theme=dark" alt="PostgreSQL, Redis, Prisma"/> &nbsp;<code>Qdrant</code> · <code>IndexedDB</code></td>
+  </tr>
+  <tr>
+    <td><strong>Development Tools</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,vscode&theme=dark" alt="Docker, Git, GitHub Actions, Linux, VS Code"/></td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- 6. GITHUB TELEMETRY DASHBOARD -->
+### `05` / GitHub Telemetry
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=codename-harsh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9&icon_color=38BDF8&rank_icon=github" alt="GitHub statistics"/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codename-harsh&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9&langs_count=6" alt="Most used languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=codename-harsh&theme=transparent&hide_border=true&ring=2DD4BF&fire=38BDF8&currStreakLabel=2DD4BF" alt="Contribution streak"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=codename-harsh&bg_color=0d1117&color=94a3b8&line=2dd4bf&point=ffffff&area=true&hide_border=true&custom_title=Commit%20Activity" alt="Contribution activity graph"/>
+<img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/profile-assets/developer-telemetry.svg" alt="Live GitHub engineering telemetry dashboard"/>
 
 </div>
 
 <br/>
 
-<!-- CONTRIBUTION SNAKE -->
-
-## `05` / Contribution playground
+<!-- 7. CONTRIBUTION SNAKE -->
+### `06` / Contribution Graph
 
 <div align="center">
 
@@ -187,33 +136,28 @@ A privacy-focused payment experience featuring dynamic QR passes, expiration con
   <img width="100%" alt="Snake eating GitHub contributions" src="https://raw.githack.com/codename-harsh/codename-harsh/profile-assets/github-snake.svg"/>
 </picture>
 
-<sub>A little more progress, one commit at a time.</sub>
-
 </div>
 
 <br/>
 
-<!-- CURRENT FOCUS -->
-
-## `06` / Current focus
-
-```cpp
-while (curiosity > 0) {
-    learn();
-    solve();
-    build();
-    improve();
-}
-```
-
+<!-- 8. SOCIAL LINKS & ANIMATED FOOTER -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=4000&pause=1800&color=64748B&center=true&vCenter=true&width=700&lines=The+best+work+is+still+ahead.;Currently+compiling+the+next+version+of+myself." alt="Animated closing message"/>
-
-<sub>Designed with intent. Built with curiosity.</sub>
+<a href="https://github.com/codename-harsh">
+  <img src="https://img.shields.io/badge/GitHub-080C12?style=for-the-badge&logo=github&logoColor=EAF2F8" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/codenameharsh07/">
+  <img src="https://img.shields.io/badge/LinkedIn-080C12?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
+</a>
+<a href="https://x.com/codenameharsh">
+  <img src="https://img.shields.io/badge/X-080C12?style=for-the-badge&logo=x&logoColor=EAF2F8" alt="X"/>
+</a>
+<a href="https://t.me/harshxx66">
+  <img src="https://img.shields.io/badge/Telegram-080C12?style=for-the-badge&logo=telegram&logoColor=00D9B5" alt="Telegram"/>
+</a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:080C14,50:122536,100:125E5A"/>
+<img width="100%" src="https://raw.githack.com/codename-harsh/codename-harsh/main/assets/footer.svg" alt="codename-harsh — Always a work in progress."/>
 
 </div>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="266" viewBox="0 0 1000 266" role="img" aria-label="MaskPay — Dynamic UPI Privacy Studio">
+  <title>MaskPay — Dynamic UPI Privacy Studio</title>
+  <style>
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+</style>
+  <defs>
+    <linearGradient id="mp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C12"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="mp-beam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00D9B5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D9B5" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00D9B5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="264" rx="16" fill="url(#mp-bg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <circle cx="42" cy="34" r="3.5" fill="#00D9B5">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#00D9B5" letter-spacing="2">PROJECT 03 · FINTECH &amp; PRIVACY</text>
+
+  <text x="36" y="78" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#EAF2F8">MaskPay</text>
+  <text x="36" y="100" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#00D9B5">Dynamic UPI Privacy Studio</text>
+
+  <text x="36" y="128" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Mint time-limited, amount-locked UPI passes with instant revocation, group</text>
+  <text x="36" y="146" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">bill-splitting, multi-persona vault, and HTML5 Canvas poster generation.</text>
+
+  <text x="36" y="172" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#EAF2F8">• Expiring QR passes &amp; amount locks</text>
+  <text x="36" y="190" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">• Client-side persona storage · kill-switch revocation</text>
+
+  <rect x="36" y="204" width="88" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="80.0" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Next.js 15</text>
+  <rect x="132" y="204" width="88" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="176.0" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">TypeScript</text>
+  <rect x="228" y="204" width="101" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="278.5" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Tailwind CSS</text>
+  <rect x="337" y="204" width="101" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="387.5" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">HTML5 Canvas</text>
+  <rect x="446" y="204" width="60" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="476.0" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Prisma</text>
+  <rect x="36" y="232" width="115" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="93.5" y="247" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">UPI Deep Links</text>
+
+  <!-- Right Dynamic Pass Panel -->
+  <rect x="604" y="24" width="364" height="218" rx="12" fill="#0C121D" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="622" y="45" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B" letter-spacing="1.2">DEMO PASS · NON-FUNCTIONAL QR</text>
+  <line x1="604" y1="54" x2="968" y2="54" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Expiration TTL ring -->
+  <circle cx="780" cy="122" r="62" fill="none" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="780" cy="122" r="62" fill="none" stroke="#00D9B5" stroke-width="2.5" stroke-linecap="round"
+          stroke-dasharray="389.56" transform="rotate(-90 780 122)">
+    <animate attributeName="stroke-dashoffset" values="0;389.56;389.56" keyTimes="0;0.75;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stylized QR -->
+  <g>
+    <animate attributeName="opacity" values="1;1;0.18;0.18;1" keyTimes="0;0.74;0.78;0.94;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="736" y="78" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="749" y="78" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="762" y="78" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="788" y="78" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="801" y="78" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="814" y="78" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="736" y="91" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="762" y="91" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="775" y="91" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="788" y="91" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="814" y="91" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="736" y="104" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="749" y="104" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="762" y="104" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="788" y="104" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="801" y="104" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="814" y="104" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="749" y="117" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="775" y="117" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="801" y="117" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="736" y="130" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="749" y="130" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="762" y="130" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="775" y="130" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="801" y="130" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="814" y="130" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="736" y="143" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="762" y="143" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="788" y="143" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="814" y="143" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="736" y="156" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="749" y="156" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/><rect x="762" y="156" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="788" y="156" width="10" height="10" rx="2" fill="#00D9B5" fill-opacity="0.88"/><rect x="801" y="156" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.88"/>
+    <!-- Subtle scanning beam -->
+    <rect x="732" y="74" width="96" height="14" fill="url(#mp-beam)">
+      <animate attributeName="y" values="74;152;74" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Status indicator -->
+  <g>
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.75" dur="8s" calcMode="discrete" repeatCount="indefinite"/>
+    <rect x="676" y="198" width="208" height="24" rx="6" fill="#00D9B5" fill-opacity="0.12" stroke="#00D9B5" stroke-opacity="0.45"/>
+    <text x="780" y="213.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#00D9B5">PASS ACTIVE · TTL COUNTDOWN</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" keyTimes="0;0.75" dur="8s" calcMode="discrete" repeatCount="indefinite"/>
+    <rect x="676" y="198" width="208" height="24" rx="6" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.45"/>
+    <text x="780" y="213.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#F87171">TTL EXPIRED · PASS REVOKED</text>
+  </g>
+</svg>

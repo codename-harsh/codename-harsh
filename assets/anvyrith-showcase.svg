@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img" aria-label="ANVYRITH — Beyond Documents. Into Discovery.">
+  <title>ANVYRITH — AI-Powered Document Intelligence and Research Workspace</title>
+  <style>
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+</style>
+  <defs>
+    <linearGradient id="anv-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C12"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="anv-glow" cx="80%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#00D9B5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080C12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="314" rx="16" fill="url(#anv-bg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="998" height="314" rx="16" fill="url(#anv-glow)"/>
+
+  <!-- Top eyebrow -->
+  <circle cx="42" cy="34" r="3.5" fill="#00D9B5">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#00D9B5" letter-spacing="2">FLAGSHIP · PROJECT 01</text>
+
+  <!-- Official ANVYRITH radial mark from repository -->
+  <g transform="translate(36, 56) scale(1.1)" fill="#00D9B5">
+    <path transform="rotate(0 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(30 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(60 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(90 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(120 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(150 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(180 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(210 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(240 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(270 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(300 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+    <path transform="rotate(330 20 20)" d="M18 2 Q25 7 21 17 L19 17 Q21 10 15 5Z"/>
+  </g>
+  <text x="92" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#EAF2F8" letter-spacing="1.4">ANVYRITH</text>
+  <text x="92" y="105" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#00D9B5">Beyond Documents. Into Discovery.</text>
+
+  <text x="36" y="136" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#EAF2F8">AI-Powered Document Intelligence &amp; Research Workspace</text>
+  <text x="36" y="157" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">Combines a browser-local PDF studio (IndexedDB, PDF.js, OCR) with an optional</text>
+  <text x="36" y="175" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">FastAPI + Qdrant hybrid retrieval backend for multilingual Q&amp;A with citations.</text>
+
+  <!-- Implemented vs Planned -->
+  <rect x="36" y="192" width="84" height="18" rx="4" fill="#00D9B5" fill-opacity="0.14" stroke="#00D9B5" stroke-opacity="0.4"/>
+  <text x="78" y="204.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#00D9B5">IMPLEMENTED</text>
+  <text x="128" y="204.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Multi-doc RAG, [p.N] citations, PDF editor, Map, Notes, Quiz &amp; Export</text>
+
+  <rect x="36" y="216" width="84" height="18" rx="4" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.4" stroke-dasharray="3 2"/>
+  <text x="78" y="228.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#38BDF8">IN PROGRESS</text>
+  <text x="128" y="228.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Multi-provider free-tier routing &amp; hosted multi-user workspace isolation</text>
+
+  <rect x="36" y="246" width="88" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="80.0" y="261" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Next.js 15</text>
+  <rect x="131" y="246" width="74" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="168.0" y="261" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">React 19</text>
+  <rect x="212" y="246" width="88" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="256.0" y="261" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">TypeScript</text>
+  <rect x="307" y="246" width="60" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="337.0" y="261" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Python</text>
+  <rect x="374" y="246" width="67" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="407.5" y="261" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">FastAPI</text>
+  <rect x="448" y="246" width="60" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="478.0" y="261" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Qdrant</text>
+  <rect x="36" y="274" width="88" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="80.0" y="289" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">PostgreSQL</text>
+  <rect x="131" y="274" width="54" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="158.0" y="289" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Redis</text>
+  <rect x="192" y="274" width="60" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="222.0" y="289" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Cohere</text>
+  <rect x="259" y="274" width="60" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="289.0" y="289" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Gemini</text>
+  <rect x="326" y="274" width="60" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="356.0" y="289" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">PDF.js</text>
+  <rect x="393" y="274" width="54" height="22" rx="6" fill="#00D9B5" fill-opacity="0.08" stroke="#00D9B5" stroke-opacity="0.35" stroke-width="1"/><text x="420.0" y="289" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">RAGAS</text>
+
+  <!-- Right Workspace Preview -->
+  <rect x="604" y="28" width="364" height="260" rx="12" fill="#0C121D" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="604" y="28" width="364" height="34" rx="12" fill="#0F172A"/>
+  <rect x="604" y="48" width="364" height="14" fill="#0F172A"/>
+  <line x1="604" y1="62" x2="968" y2="62" stroke="#1E293B" stroke-width="1"/>
+  <text x="620" y="49" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">studio / research-workspace</text>
+  <rect x="866" y="37" width="88" height="18" rx="5" fill="#00D9B5" fill-opacity="0.12" stroke="#00D9B5" stroke-opacity="0.4"/>
+  <text x="910" y="49" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#00D9B5">EN · HI · MULTI</text>
+
+  <!-- Left PDF column inside preview -->
+  <rect x="620" y="76" width="152" height="196" rx="8" fill="#090E17" stroke="#1E293B" stroke-width="1"/>
+  <text x="632" y="96" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">SOURCE PDF · 42 PAGES</text>
+  <rect x="632" y="108" width="118" height="6" rx="3" fill="#1E293B"/>
+  <rect x="632" y="124" width="128" height="6" rx="3" fill="#1E293B"/>
+  <rect x="632" y="140" width="96" height="6" rx="3" fill="#1E293B"/>
+  <rect x="632" y="156" width="124" height="6" rx="3" fill="#1E293B"/>
+  <rect x="632" y="172" width="110" height="6" rx="3" fill="#1E293B"/>
+  <rect x="632" y="188" width="126" height="6" rx="3" fill="#1E293B"/>
+  <rect x="632" y="204" width="88" height="6" rx="3" fill="#1E293B"/>
+  <rect x="632" y="220" width="118" height="6" rx="3" fill="#1E293B"/>
+  <rect x="632" y="236" width="102" height="6" rx="3" fill="#1E293B"/>
+
+  <!-- Animated scan highlight over source lines -->
+  <rect x="626" y="119" width="140" height="16" rx="4" fill="#00D9B5" fill-opacity="0.16" stroke="#00D9B5" stroke-opacity="0.7">
+    <animate attributeName="y" values="119;151;183;215" dur="6s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right Answer + Citation column inside preview -->
+  <rect x="784" y="76" width="168" height="132" rx="8" fill="#090E17" stroke="#1E293B" stroke-width="1"/>
+  <text x="796" y="96" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#00D9B5">GROUNDED ANSWER</text>
+  <rect x="796" y="108" width="142" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.5"/>
+  <rect x="796" y="121" width="128" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.4"/>
+  <rect x="796" y="134" width="136" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.4"/>
+  <rect x="796" y="147" width="104" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.35"/>
+
+  <!-- Cycling verified page citation pill -->
+  <g opacity="1">
+    <animate attributeName="opacity" values="1;0;0;0" keyTimes="0;0.25;0.5;0.75" dur="6s" calcMode="discrete" repeatCount="indefinite"/>
+    <rect x="796" y="172" width="54" height="20" rx="5" fill="#00D9B5" fill-opacity="0.16" stroke="#00D9B5"/>
+    <text x="823" y="185.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#00D9B5">[p.3]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.25;0.5;0.75" dur="6s" calcMode="discrete" repeatCount="indefinite"/>
+    <rect x="796" y="172" width="58" height="20" rx="5" fill="#00D9B5" fill-opacity="0.16" stroke="#00D9B5"/>
+    <text x="825" y="185.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#00D9B5">[p.14]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.25;0.5;0.75" dur="6s" calcMode="discrete" repeatCount="indefinite"/>
+    <rect x="796" y="172" width="58" height="20" rx="5" fill="#00D9B5" fill-opacity="0.16" stroke="#00D9B5"/>
+    <text x="825" y="185.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#00D9B5">[p.27]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1" keyTimes="0;0.25;0.5;0.75" dur="6s" calcMode="discrete" repeatCount="indefinite"/>
+    <rect x="796" y="172" width="58" height="20" rx="5" fill="#00D9B5" fill-opacity="0.16" stroke="#00D9B5"/>
+    <text x="825" y="185.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#00D9B5">[p.39]</text>
+  </g>
+  <text x="864" y="185.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">cited ✓</text>
+
+  <!-- Study tools mini-cards -->
+  <rect x="784" y="216" width="80" height="24" rx="5" fill="#090E17" stroke="#1E293B"/>
+  <text x="824" y="232" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#94A3B8">Summary</text>
+  <rect x="872" y="216" width="80" height="24" rx="5" fill="#090E17" stroke="#1E293B"/>
+  <text x="912" y="232" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#94A3B8">Mind Map</text>
+  <rect x="784" y="248" width="80" height="24" rx="5" fill="#090E17" stroke="#1E293B"/>
+  <text x="824" y="264" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#94A3B8">Flashcards</text>
+  <rect x="872" y="248" width="80" height="24" rx="5" fill="#090E17" stroke="#1E293B"/>
+  <text x="912" y="264" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#94A3B8">Quiz</text>
+</svg>

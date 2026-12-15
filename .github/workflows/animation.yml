@@ -11,6 +11,7 @@ on:
       - main
     paths:
       - ".github/workflows/animation.yml"
+      - ".github/scripts/generate_telemetry.py"
 
 permissions:
   contents: write
@@ -25,134 +26,47 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: codename-harsh
           outputs: |
-            dist/github-snake.svg?palette=github-light&color_snake=#0D9488&color_dots=#EBEDF0,#99F6E4,#5EEAD4,#14B8A6,#115E59
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#38BDF8&color_dots=#161B22,#134E4A,#0F766E,#14B8A6,#5EEAD4
+            dist/github-snake.svg?palette=github-light&color_snake=#00B89C&color_dots=#EBEDF0,#99F6E4,#5EEAD4,#14B8A6,#0F766E
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00D9B5&color_dots=#161B22,#0D3B3E,#0E5A58,#00A896,#38BDF8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate animated terminal
-        run: |
-          mkdir -p dist
-
-          cat > dist/terminal.svg <<'EOF'
-          <svg xmlns="http://www.w3.org/2000/svg"
-               width="850" height="200"
-               viewBox="0 0 850 200">
-
-            <defs>
-              <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#0D1117"/>
-                <stop offset="100%" stop-color="#132733"/>
-              </linearGradient>
-
-              <linearGradient id="accent">
-                <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
-                <stop offset="50%" stop-color="#2DD4BF" stop-opacity="1"/>
-                <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
-              </linearGradient>
-
-              <clipPath id="frame">
-                <rect width="848" height="198" x="1" y="1" rx="12"/>
-              </clipPath>
-
-              <clipPath id="cmd1-clip">
-                <rect x="165" y="54" width="0" height="26">
-                  <animate attributeName="width" from="0" to="140" begin="0.3s" dur="0.6s" fill="freeze"/>
-                </rect>
-              </clipPath>
-
-              <clipPath id="out1-clip">
-                <rect x="25" y="78" width="0" height="26">
-                  <animate attributeName="width" from="0" to="520" begin="1.1s" dur="0.5s" fill="freeze"/>
-                </rect>
-              </clipPath>
-
-              <clipPath id="cmd2-clip">
-                <rect x="165" y="108" width="0" height="26">
-                  <animate attributeName="width" from="0" to="220" begin="1.8s" dur="0.8s" fill="freeze"/>
-                </rect>
-              </clipPath>
-
-              <clipPath id="out2-clip">
-                <rect x="25" y="135" width="0" height="28">
-                  <animate attributeName="width" from="0" to="520" begin="2.8s" dur="0.6s" fill="freeze"/>
-                </rect>
-              </clipPath>
-            </defs>
-
-            <rect x="1" y="1" width="848" height="198"
-                  rx="12" fill="url(#gradient)"
-                  stroke="#263747"/>
-
-            <circle cx="23" cy="22" r="4.5" fill="#F87171"/>
-            <circle cx="38" cy="22" r="4.5" fill="#FBBF24"/>
-            <circle cx="53" cy="22" r="4.5" fill="#34D399"/>
-
-            <text x="425" y="26" text-anchor="middle"
-                  font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace"
-                  font-size="11" fill="#94A3B8">codename-harsh — terminal</text>
-
-            <path d="M1 42 H849" stroke="#263747"/>
-
-            <g font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">
-
-              <text x="25" y="72" fill="#2DD4BF" font-weight="600">harsh@github:~$</text>
-              <g clip-path="url(#cmd1-clip)">
-                <text x="165" y="72" fill="#E2E8F0">whoami</text>
-              </g>
-
-              <g clip-path="url(#out1-clip)">
-                <text x="25" y="97" fill="#94A3B8">Computer Science Student / Developer</text>
-              </g>
-
-              <text x="25" y="126" fill="#2DD4BF" font-weight="600" opacity="0">
-                harsh@github:~$
-                <animate attributeName="opacity" from="0" to="1" begin="1.7s" dur="0.1s" fill="freeze"/>
-              </text>
-              <g clip-path="url(#cmd2-clip)">
-                <text x="165" y="126" fill="#E2E8F0">./build_future</text>
-              </g>
-
-              <g clip-path="url(#out2-clip)">
-                <text x="25" y="153" xml:space="preserve"><tspan fill="#94A3B8">Learning. Engineering. Creating. </tspan><tspan fill="#2DD4BF">&#x258B;<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
-              </g>
-
-            </g>
-
-            <circle cx="736" cy="22" r="4" fill="#2DD4BF">
-              <animate attributeName="opacity"
-                       values="1;0.25;1"
-                       dur="2s"
-                       repeatCount="indefinite"/>
-            </circle>
-
-            <text x="748" y="26" font-size="10"
-                  font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace"
-                  fill="#2DD4BF">BUILD MODE</text>
-
-            <g clip-path="url(#frame)">
-              <rect x="-220" y="196" width="220" height="2"
-                    fill="url(#accent)">
-                <animate attributeName="x"
-                         from="-220" to="850"
-                         dur="4s"
-                         repeatCount="indefinite"/>
-              </rect>
-            </g>
-
-          </svg>
-          EOF
-
-      - name: Publish animations
-        uses: crazy-max/ghaction-github-pages@v5
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          target_branch: profile-assets
-          build_dir: dist
-          keep_history: true
+          python-version: "3.12"
+
+      - name: Generate developer telemetry dashboard
+        run: python .github/scripts/generate_telemetry.py dist/developer-telemetry.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: codename-harsh
+
+      - name: Publish changed assets to profile-assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git fetch origin profile-assets
+          git worktree add -B profile-assets ../profile-assets origin/profile-assets
+          cd ../profile-assets
+
+          cp "${GITHUB_WORKSPACE}/dist/github-snake.svg" ./github-snake.svg
+          cp "${GITHUB_WORKSPACE}/dist/github-snake-dark.svg" ./github-snake-dark.svg
+          cp "${GITHUB_WORKSPACE}/dist/developer-telemetry.svg" ./developer-telemetry.svg
+
+          git add github-snake.svg github-snake-dark.svg developer-telemetry.svg
+          if git diff --cached --quiet; then
+            echo "No changes in generated profile assets; skipping commit."
+          else
+            git commit -m "Update daily profile telemetry and contribution snake"
+            git push origin profile-assets
+          fi

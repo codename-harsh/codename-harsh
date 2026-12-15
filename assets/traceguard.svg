@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="266" viewBox="0 0 1000 266" role="img" aria-label="TraceGuard — Web Privacy and Security Intelligence">
+  <title>TraceGuard — Web Privacy and Security Intelligence</title>
+  <style>
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+</style>
+  <defs>
+    <linearGradient id="tg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C12"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="tg-sweep" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="264" rx="16" fill="url(#tg-bg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <circle cx="42" cy="34" r="3.5" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="2">PROJECT 02 · PRIVACY &amp; SECURITY</text>
+
+  <text x="36" y="78" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#EAF2F8">TraceGuard</text>
+  <text x="36" y="100" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">Web Privacy &amp; Security Intelligence</text>
+
+  <text x="36" y="128" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Inspects browser requests, third-party trackers, cookies, storage, and transport</text>
+  <text x="36" y="146" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">signals through a Chromium MV3 extension and deterministic scoring engine.</text>
+
+  <text x="36" y="172" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#EAF2F8">• MV3 Extension + FastAPI + Next.js Dashboard</text>
+  <text x="36" y="190" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">• Deterministic signal inspection · 170+ automated tests</text>
+
+  <rect x="36" y="204" width="88" height="22" rx="6" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="80.0" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">TypeScript</text>
+  <rect x="132" y="204" width="88" height="22" rx="6" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="176.0" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Next.js 14</text>
+  <rect x="228" y="204" width="60" height="22" rx="6" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="258.0" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Python</text>
+  <rect x="296" y="204" width="67" height="22" rx="6" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="329.5" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">FastAPI</text>
+  <rect x="371" y="204" width="94" height="22" rx="6" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="418.0" y="219" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Manifest V3</text>
+  <rect x="36" y="232" width="88" height="22" rx="6" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="80.0" y="247" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">PostgreSQL</text>
+  <rect x="132" y="232" width="88" height="22" rx="6" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="176.0" y="247" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Playwright</text>
+  <rect x="228" y="232" width="60" height="22" rx="6" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/><text x="258.0" y="247" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#EAF2F8">Vitest</text>
+
+  <!-- Right Privacy Signal & Connection Inspector -->
+  <rect x="604" y="24" width="364" height="218" rx="12" fill="#0C121D" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="622" y="46" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#38BDF8" letter-spacing="1.4">SIGNAL INSPECTOR · LIVE TRACE</text>
+  <line x1="604" y1="56" x2="968" y2="56" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Browser node -> network connections -> signal nodes -->
+  <rect x="622" y="114" width="76" height="44" rx="8" fill="#090E17" stroke="#38BDF8" stroke-opacity="0.6"/>
+  <text x="660" y="133" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#EAF2F8">Browser</text>
+  <text x="660" y="148" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#38BDF8">MV3 Hook</text>
+
+  <!-- Network paths -->
+  <path d="M 698 126 C 745 126, 750 86, 796 86" fill="none" stroke="#1E293B" stroke-width="1.4"/>
+  <path d="M 698 136 L 796 136" fill="none" stroke="#1E293B" stroke-width="1.4"/>
+  <path d="M 698 146 C 745 146, 750 186, 796 186" fill="none" stroke="#1E293B" stroke-width="1.4"/>
+
+  <circle r="2.6" fill="#00D9B5">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 698 126 C 745 126, 750 86, 796 86"/>
+  </circle>
+  <circle r="2.6" fill="#38BDF8">
+    <animateMotion dur="3.1s" begin="0.7s" repeatCount="indefinite" path="M 698 136 L 796 136"/>
+  </circle>
+  <circle r="2.6" fill="#F87171">
+    <animateMotion dur="2.9s" begin="1.3s" repeatCount="indefinite" path="M 698 146 C 745 146, 750 186, 796 186"/>
+  </circle>
+
+  <!-- Signal boxes -->
+  <rect x="796" y="70" width="154" height="32" rx="6" fill="#090E17" stroke="#1E293B"/>
+  <circle cx="810" cy="86" r="3" fill="#00D9B5"/>
+  <text x="820" y="89.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">network / headers</text>
+
+  <rect x="796" y="120" width="154" height="32" rx="6" fill="#090E17" stroke="#1E293B"/>
+  <circle cx="810" cy="136" r="3" fill="#38BDF8"/>
+  <text x="820" y="139.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">cookies / storage</text>
+
+  <rect x="796" y="170" width="154" height="32" rx="6" fill="#090E17" stroke="#F87171" stroke-opacity="0.4"/>
+  <circle cx="810" cy="186" r="3" fill="#F87171">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="820" y="189.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#EAF2F8">tracker detected</text>
+
+  <!-- Restrained scanning indicator bar -->
+  <rect x="622" y="216" width="328" height="6" rx="3" fill="#090E17" stroke="#1E293B"/>
+  <rect x="622" y="216" width="82" height="6" rx="3" fill="url(#tg-sweep)">
+    <animate attributeName="x" values="622;868;622" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

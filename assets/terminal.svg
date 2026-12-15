@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236" role="img" aria-label="Developer introduction terminal for Harshvardhan Singh">
+  <title>Developer introduction terminal — Harshvardhan Singh</title>
+  <style>
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+</style>
+  <defs>
+    <linearGradient id="term-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C12"/>
+      <stop offset="100%" stop-color="#0D1420"/>
+    </linearGradient>
+    <linearGradient id="scan-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9B5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D9B5" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="term-frame">
+      <rect x="1" y="1" width="998" height="234" rx="14"/>
+    </clipPath>
+    <clipPath id="t-cmd1">
+      <rect x="52" y="54" width="0" height="24">
+        <animate attributeName="width" from="0" to="340" begin="0.2s" dur="0.7s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="t-out1">
+      <rect x="32" y="80" width="0" height="50">
+        <animate attributeName="width" from="0" to="920" begin="1.0s" dur="0.6s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="t-cmd2">
+      <rect x="52" y="132" width="0" height="24">
+        <animate attributeName="width" from="0" to="340" begin="1.8s" dur="0.7s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="t-out2">
+      <rect x="32" y="158" width="0" height="26">
+        <animate attributeName="width" from="0" to="920" begin="2.6s" dur="0.6s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="t-cmd3">
+      <rect x="52" y="186" width="0" height="28">
+        <animate attributeName="width" from="0" to="920" begin="3.4s" dur="0.7s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="234" rx="14" fill="url(#term-bg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="998" height="38" rx="14" fill="#0C121D"/>
+  <rect x="1" y="24" width="998" height="15" fill="#0C121D"/>
+  <line x1="1" y1="39" x2="999" y2="39" stroke="#1E293B" stroke-width="1"/>
+
+  <circle cx="24" cy="20" r="4.5" fill="#F87171" fill-opacity="0.8"/>
+  <circle cx="40" cy="20" r="4.5" fill="#FBBF24" fill-opacity="0.8"/>
+  <circle cx="56" cy="20" r="4.5" fill="#34D399" fill-opacity="0.8"/>
+
+  <text x="500" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">harsh@psit-kanpur: ~/profile</text>
+  <circle cx="888" cy="20" r="3.5" fill="#00D9B5">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="899" y="24" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#00D9B5">zsh · active</text>
+
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <text x="32" y="72" fill="#00D9B5" font-weight="600">$</text>
+    <g clip-path="url(#t-cmd1)">
+      <text x="52" y="72" fill="#EAF2F8">cat background.yml</text>
+    </g>
+
+    <g clip-path="url(#t-out1)">
+      <text x="52" y="97" xml:space="preserve"><tspan fill="#64748B">education: </tspan><tspan fill="#94A3B8">B.Tech Computer Science student at PSIT, Kanpur</tspan></text>
+      <text x="52" y="118" xml:space="preserve"><tspan fill="#64748B">journey:   </tspan><tspan fill="#38BDF8">C foundations</tspan><tspan fill="#64748B"> → </tspan><tspan fill="#38BDF8">C++ &amp; Data Structures</tspan><tspan fill="#64748B"> → </tspan><tspan fill="#94A3B8">competitive programming &amp; DSA</tspan></text>
+    </g>
+
+    <text x="32" y="148" fill="#00D9B5" font-weight="600" opacity="0">
+      $
+      <animate attributeName="opacity" from="0" to="1" begin="1.7s" dur="0.1s" fill="freeze"/>
+    </text>
+    <g clip-path="url(#t-cmd2)">
+      <text x="52" y="148" fill="#EAF2F8">./focus --areas</text>
+    </g>
+
+    <g clip-path="url(#t-out2)">
+      <text x="52" y="173" xml:space="preserve"><tspan fill="#64748B">exploring: </tspan><tspan fill="#94A3B8">Backend Engineering · System Design · Applied AI · Cybersecurity</tspan></text>
+    </g>
+
+    <text x="32" y="204" fill="#00D9B5" font-weight="600" opacity="0">
+      $
+      <animate attributeName="opacity" from="0" to="1" begin="3.3s" dur="0.1s" fill="freeze"/>
+    </text>
+    <g clip-path="url(#t-cmd3)">
+      <text x="52" y="204" xml:space="preserve"><tspan fill="#EAF2F8">building practical software products </tspan><tspan fill="#00D9B5">&#x258B;<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+    </g>
+  </g>
+
+  <g clip-path="url(#term-frame)">
+    <rect x="-240" y="233" width="240" height="2" fill="url(#scan-bar)">
+      <animate attributeName="x" from="-240" to="1000" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
