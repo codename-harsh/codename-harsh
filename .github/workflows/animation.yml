@@ -34,8 +34,8 @@ jobs:
         with:
           github_user_name: codename-harsh
           outputs: |
-            dist/github-snake.svg?palette=github-light&color_snake=#00B89C&color_dots=#EBEDF0,#99F6E4,#5EEAD4,#14B8A6,#0F766E
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00D9B5&color_dots=#161B22,#0D3B3E,#0E5A58,#00A896,#38BDF8
+            dist/snake-day.svg?palette=github-light&color_snake=#1D5CA8&color_dots=#E4E8EC,#FFE58A,#FFCB05,#E0A800,#A87B00
+            dist/snake-night.svg?palette=github-dark&color_snake=#FFCB05&color_dots=#1B2230,#173F7A,#2462B4,#4C8FE6,#9CC4FF
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -59,11 +59,11 @@ jobs:
           git worktree add -B profile-assets ../profile-assets origin/profile-assets
           cd ../profile-assets
 
-          cp "${GITHUB_WORKSPACE}/dist/github-snake.svg" ./github-snake.svg
-          cp "${GITHUB_WORKSPACE}/dist/github-snake-dark.svg" ./github-snake-dark.svg
+          cp "${GITHUB_WORKSPACE}/dist/snake-day.svg" ./snake-day.svg
+          cp "${GITHUB_WORKSPACE}/dist/snake-night.svg" ./snake-night.svg
           cp "${GITHUB_WORKSPACE}/dist/developer-telemetry.svg" ./developer-telemetry.svg
 
-          git add github-snake.svg github-snake-dark.svg developer-telemetry.svg
+          git add snake-day.svg snake-night.svg developer-telemetry.svg
           if git diff --cached --quiet; then
             echo "No changes in generated profile assets; skipping commit."
           else

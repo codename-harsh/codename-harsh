@@ -30,3 +30,10 @@ I'm a second-year Computer Science undergraduate at PSIT Kanpur. I build full-st
 ## Problem solving
 
 I've solved 500+ problems on [LeetCode](https://leetcode.com/u/codenameharsh/), mostly in C++. My solutions sync to [DSA-LeetCode](https://github.com/codename-harsh/DSA-LeetCode).
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codename-harsh/codename-harsh/profile-assets/snake-night.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/codename-harsh/codename-harsh/profile-assets/snake-day.svg" alt="A snake moving across my GitHub contribution graph">
+</picture>
