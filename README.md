@@ -36,7 +36,7 @@ B.Tech Computer Science student at **PSIT, Kanpur**. Started programming with **
 </div>
 
 > **ANVYRITH** — *Beyond Documents. Into Discovery.*
-> Evolving from a multilingual RAG assistant into an evidence-first document intelligence and research workspace. **Implemented:** browser-local PDF studio (`IndexedDB`, `PDF.js`, `pdf-lib`, English/Hindi `Tesseract.js` OCR), multi-document Q&A with `[p.N]` page citations, optional `FastAPI` + `Qdrant` hybrid dense/BM25 retrieval + `Cross-Encoder` reranking (`RAGAS` evaluated), plus `Summary`, `Revision Chart`, `Mind Map`, `Flashcards`, `Quiz`, `Notes`, and `.docx`/`.pptx` export. **In progress:** accessible multi-provider free-tier model routing and hosted multi-user workspace isolation.
+> Evolving from a multilingual RAG assistant into an evidence-first document intelligence and research workspace. **Implemented:** browser-local PDF studio (`IndexedDB`, `PDF.js`, `pdf-lib`, English/Hindi `Tesseract.js` OCR), multi-document Q&A with `[p.N]` page citations, optional `FastAPI` + `Qdrant` hybrid dense/BM25 retrieval + `Cross-Encoder` reranking (`RAGAS` evaluation harness, benchmark pending), plus `Summary`, `Revision Chart`, `Mind Map`, `Flashcards`, `Quiz`, `Notes`, and `.docx`/`.pptx` export. **In progress:** accessible multi-provider free-tier model routing and hosted multi-user workspace isolation.
 > → [`codename-harsh/ANVYRITH`](https://github.com/codename-harsh/ANVYRITH)
 
 <br/>
