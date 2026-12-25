@@ -3,7 +3,7 @@
   <img width="100%" src="./assets/station/station-day.svg" alt="Railway station with a yellow name board reading Harshvardhan Singh in Hindi and English. A train passes with C++, Python, TypeScript, FastAPI, Next.js, PostgreSQL and Docker written on its coaches.">
 </picture>
 
-I'm a second-year computer science student at PSIT Kanpur. I build full-stack products, and I'm now going deeper into backend engineering: databases, concurrency, and systems that recover when something fails.
+I'm a second-year Computer Science undergraduate at PSIT Kanpur. I build full-stack products with TypeScript, Python, FastAPI and PostgreSQL. My current focus is backend engineering: data modelling, concurrency, and reliable background processing.
 
 **Open to software engineering internships.** Reach me on [LinkedIn](https://www.linkedin.com/in/codenameharsh07/), [X](https://x.com/codenameharsh) or [Telegram](https://t.me/harshxx66).
 
@@ -20,6 +20,12 @@ I'm a second-year computer science student at PSIT Kanpur. I build full-stack pr
 <a href="https://github.com/codename-harsh/maskpay"><img width="100%" src="./assets/station/board-maskpay.svg" alt="MaskPay: UPI payment QR codes that expire and can be revoked. Next.js, TypeScript, AES-256-GCM."></a>
 
 [Try MaskPay](https://maskpay-umber.vercel.app) or [read the code](https://github.com/codename-harsh/maskpay). Conditional writes stop two people from spending the last use of the same pass.
+
+## A bug I investigated
+
+<a href="https://github.com/codename-harsh/snow-scroll-rendering-investigation"><img width="100%" src="./assets/station/board-snowline.svg" alt="Snowline: why LeetCode's snow slips off its card when you scroll. Canvas, ResizeObserver, Playwright."></a>
+
+[Try the demo](https://codename-harsh.github.io/snow-scroll-rendering-investigation/) or [read the investigation](https://github.com/codename-harsh/snow-scroll-rendering-investigation). The snow drifted up to 96 px from its card in Edge and Brave. My local patch brought that under 1 px while scrolling. This is an independent study, not a fix LeetCode has shipped.
 
 ## Problem solving
 
